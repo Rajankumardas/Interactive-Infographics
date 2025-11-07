@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Global Internet Usage 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌍 Global Internet Usage in 2025</h1>
+        <p>Explore how the world connects online — by region, device, and growth trends.</p>
+    </header>
+
+    <main>
+        <!-- World Map Section -->
+        <section class="section" id="world-map-section">
+            <h2>🌐 Regional Internet Penetration</h2>
+            <div class="map-container">
+                <div class="region" data-region="India" data-penetration="95" data-population="146.39cr" data-users="350M">
+                    <span>India</span>
+                </div>
+                <div class="region" data-region="Australia" data-penetration="89" data-population="750M" data-users="670M">
+                    <span>Australia</span>
+                </div>
+                <div class="region" data-region="Bangladesh" data-penetration="67" data-population="4.7B" data-users="3.2B">
+                    <span>Bangladesh</span>
+                </div>
+                <div class="region" data-region="Africa" data-penetration="43" data-population="1.4B" data-users="600M">
+                    <span>Africa</span>
+                </div>
+                <div class="region" data-region="France" data-penetration="75" data-population="660M" data-users="500M">
+                    <span>France</span>
+                </div>
+                <div class="region" data-region="Japan" data-penetration="88" data-population="43M" data-users="38M">
+                    <span>Japan</span>
+                </div>
+            </div>
+            <div class="tooltip" id="tooltip">Hover for stats</div>
+        </section>
+
+        <!-- Growth Chart Section -->
+        <section class="section" id="growth-chart-section">
+            <h2>📈 Global Internet Users Growth (2000–2025)</h2>
+            <div class="chart-container">
+                <canvas id="growthChart" width="800" height="400"></canvas>
+            </div>
+            <button id="animateChartBtn">🔄 Animate Growth</button>
+        </section>
+
+        <!-- Device Usage Section -->
+        <section class="section" id="device-section">
+            <h2>📱 Device Usage Breakdown (2025)</h2>
+            <div class="device-pies">
+                <div class="device-pie" id="mobilePie">
+                    <div class="pie" data-percent="60"></div>
+                    <p>Mobile (60%)</p>
+                </div>
+                <div class="device-pie" id="desktopPie">
+                    <div class="pie" data-percent="35"></div>
+                    <p>Desktop (35%)</p>
+                </div>
+                <div class="device-pie" id="tabletPie">
+                    <div class="pie" data-percent="5"></div>
+                    <p>Tablet (5%)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Toggle Dark Mode -->
+        <div class="controls">
+            <button id="darkModeToggle">🌙 Toggle Dark Mode</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
